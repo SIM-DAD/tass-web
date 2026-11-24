@@ -275,7 +275,7 @@ h2 {
   background: var(--tint); border: 1px solid var(--rule);
   padding: 1.4rem 1.6rem; margin: 2.5rem 0; max-width: calc(var(--measure) + 3.2rem);
 }
-.callout h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 0.4rem; }
+.callout h2, .callout h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 0.4rem; }
 .callout p { margin-bottom: 0.75rem; }
 .callout p:last-child { margin-bottom: 0; }
 
@@ -351,3 +351,17 @@ h2 {
   * { transition: none !important; }
   .btn:active { transform: none; }
 }
+
+/* ── SKIP LINK AND 44 PX TAP TARGETS (checklist A04, C01) ───────── */
+.skip { position: absolute; left: -9999px; display: inline-flex; align-items: center; min-height: 44px; }
+.skip:focus { position: fixed; left: 1rem; top: 1rem; z-index: 200; background: var(--paper);
+              color: var(--ink); padding: 0.75rem 1rem; border: 2px solid var(--ink); }
+main:focus { outline: none; }
+.btn { min-height: 44px; }
+.nav-brand, .footer-links a { min-height: 44px; min-width: 44px; }
+.footer-links a { display: inline-flex; align-items: center; }
+.footer-links { row-gap: 0; }
+.edition-price a { padding-block: 14px; }
+/* Subpages: back links, brand links, and footer links at 44 px (checklist C01) */
+.nav-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.callout h2 { letter-spacing: inherit; line-height: inherit; }
