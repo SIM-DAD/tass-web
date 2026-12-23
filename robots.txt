@@ -1,3 +1,40 @@
+# Search engines and link previews are welcome. So are assistants that fetch a page to cite it.
+# AI-training crawlers may read only the paths allowed below.
+
+User-agent: __usage_ai-training
+Allow: /$
+Allow: /index.html
+Allow: /privacy.html
+Allow: /eula.html
+Allow: /buy/
+Allow: /download/
+Allow: /support/
+Allow: /about.html
+Allow: /terms.html
+Allow: /refunds.html
+Disallow: /
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: MistralAI-Training
+User-agent: Bytespider
+Allow: /$
+Allow: /index.html
+Allow: /privacy.html
+Allow: /eula.html
+Allow: /buy/
+Allow: /download/
+Allow: /support/
+Allow: /about.html
+Allow: /terms.html
+Allow: /refunds.html
+Disallow: /
+
 User-agent: *
 Allow: /
 
