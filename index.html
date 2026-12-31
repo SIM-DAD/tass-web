@@ -63,12 +63,12 @@
     <div class="container">
       <span class="hero-eyebrow parts"><span>Text Analysis for Social Scientists</span><span>A SIM DAD LLC product</span></span>
       <h1>Deterministic, provenance-first text analysis.</h1>
-      <p class="hero-sub">TASS scores text against open, citable dictionaries and shows its work. Same inputs, byte-identical outputs, every time. Every run writes a manifest recording versions, input hashes, licenses, and citations: the record a methods section and a replication both need.</p>
+      <p class="hero-sub">TASS scores text against open, citable dictionaries and shows its work. Same inputs, byte-identical outputs, every time. Every scoring run writes a manifest recording versions, input hashes, licenses, and citations: the record a methods section and a replication both need.</p>
       <div class="hero-actions">
         <a href="#editions" class="btn btn-primary btn-lg">See the editions</a>
         <a href="https://github.com/SIM-DAD/tass" class="btn btn-ghost btn-lg">Community Edition on GitHub</a>
       </div>
-      <p class="hero-meta parts"><span>Ten bundled open dictionaries</span><span>statistics benchmarked against R</span><span>one-time purchase, no subscription</span></p>
+      <p class="hero-meta parts"><span>Seven bundled open dictionaries</span><span>statistics benchmarked against R</span><span>one-time purchase, no subscription</span></p>
     </div>
   </header>
 
@@ -88,10 +88,10 @@
           <ul class="edition-list">
             <li>Dictionary scoring engine: percent, hits, weighted, and mean metrics; group summaries; trajectories</li>
             <li>Complete CLI: score, analyze, exemplars, KWIC concordance, ingest, import, author, cite</li>
-            <li>MCP server: the whole engine as tools for your AI agent; TASS itself never calls a model</li>
+            <li>MCP server: scoring, trace-back, projects, and validation as tools for your AI agent; TASS itself never calls a model</li>
             <li>Minimal local web GUI (runs on 127.0.0.1 only)</li>
             <li>Reproducible .tassproj projects with byte-compare rerun</li>
-            <li>All ten bundled dictionaries and free registry installs</li>
+            <li>All seven bundled dictionaries and free registry installs</li>
             <li>Zero runtime dependencies; Node 18 or newer is the only requirement</li>
           </ul>
           <a href="https://github.com/SIM-DAD/tass" class="btn btn-ghost btn-full">github.com/SIM-DAD/tass</a>
@@ -121,7 +121,7 @@
     <div class="container">
       <span class="eyebrow">What it does today</span>
       <h2 id="features-h">Built for numbers you can defend.</h2>
-      <p class="section-sub">Every claim below describes a capability of the current builds of the Community Edition and the GUI Edition, documented in the public <a href="https://github.com/SIM-DAD/tass/blob/main/docs/METHODS.md">methods reference</a> and in the in-product user guide.</p>
+      <p class="section-sub">Every claim below describes a capability of the current builds of the Community Edition and the GUI Edition, documented in the public <a href="https://github.com/SIM-DAD/tass/blob/main/docs/METHODS.md">methods reference</a> or in the in-product user guide.</p>
 
       <div class="features-grid">
         <div class="feature-cell">
@@ -132,12 +132,12 @@
         <div class="feature-cell">
           <div class="feature-num parts"><span>02</span><span>Provenance</span></div>
           <h3>Every score traces to open, inspectable dictionaries</h3>
-          <p>Every run writes a manifest: tool and engine versions, SHA-256 of each input, and each lexicon's name, license, license class, and citation. Every bundled dictionary is open and verified for any use. Restricted resources such as LIWC or NRC are never bundled; if you import a copy you have licensed, TASS flags every run that touches it.</p>
+          <p>Every scoring run writes a manifest: tool and engine versions, SHA-256 of each input, and each lexicon's name, license, license class, and citation. Every bundled dictionary is open and verified for any use. Restricted resources such as LIWC or NRC are never bundled. If you import your own licensed copy, the manifest records it: an NRC EmoLex import is marked academic-only, and a LIWC-format import is marked unspecified, because TASS does not know its license.</p>
         </div>
         <div class="feature-cell">
           <div class="feature-num parts"><span>03</span><span>Statistics</span></div>
           <h3>Benchmarked against R, with a public audit report</h3>
-          <p>Welch and Student t, Mann-Whitney, ANOVA variants, Kruskal-Wallis, post-hoc tests, effect sizes, assumption checks, and Benjamini-Hochberg correction, each validated against R 4.6 golden files with agreement typically to 1e-13. Every comparison can emit a base-R script that reproduces the run independently. <a href="https://github.com/SIM-DAD/tass/blob/main/docs/BENCHMARKS.md">Read the audit report</a>.</p>
+          <p>Welch and Student t, Mann-Whitney, ANOVA variants, Kruskal-Wallis, post-hoc tests, effect sizes, assumption checks, and Benjamini-Hochberg correction, each validated against R 4.6 golden files with agreement typically to 1e-13. Every group comparison can emit a base-R script that reruns the tests and the adjusted p-values without TASS. The script does not rerun effect sizes, assumption checks, or post-hoc tests. <a href="https://github.com/SIM-DAD/tass/blob/main/docs/BENCHMARKS.md">Read the audit report</a>.</p>
         </div>
         <div class="feature-cell">
           <div class="feature-num parts"><span>04</span><span>Sentiment</span></div>
@@ -162,8 +162,8 @@
   <section class="section" id="dictionaries" aria-labelledby="dict-h">
     <div class="container">
       <span class="eyebrow">The bundle</span>
-      <h2 id="dict-h">Ten open dictionaries, licenses on the table.</h2>
-      <p class="section-sub">Every bundled dictionary is verified for any use, including commercial. Each run records the name, license, and citation of every lexicon it touched in its provenance manifest. Dictionaries published later install free by name from the <a href="https://github.com/SIM-DAD/tass-lexicons">public registry</a>, integrity-checked against a pinned SHA-256.</p>
+      <h2 id="dict-h">Seven open dictionaries, licenses on the table.</h2>
+      <p class="section-sub">Every bundled dictionary is verified for any use, including commercial. Each scoring run records the name, license, and citation of every dictionary it used in its manifest. Dictionaries published later install free by name from the <a href="https://github.com/SIM-DAD/tass-lexicons">public registry</a>, integrity-checked against a pinned SHA-256.</p>
 
       <div class="table-wrap" tabindex="0">
         <table class="data-table">
@@ -181,15 +181,12 @@
             <tr><td>labMT 1.0</td><td>Happiness (hedonometric) valence</td><td><span class="license-badge license-ccby">CC-BY</span></td></tr>
             <tr><td>Empath</td><td>194 topical and affective categories</td><td><span class="license-badge license-mit">MIT</span></td></tr>
             <tr><td>SocialSent (2000s)</td><td>Domain-induced historical sentiment</td><td><span class="license-badge license-pddl">PDDL</span></td></tr>
-            <tr><td>Warriner VAD</td><td>Valence, arousal, dominance norms</td><td><span class="license-badge license-ccby">CC-BY 4.0</span></td></tr>
-            <tr><td>Brysbaert Concreteness Norms</td><td>Concreteness ratings (2,586 words)</td><td><span class="license-badge license-ccby">CC-BY 4.0</span></td></tr>
-            <tr><td>Kuperman Age-of-Acquisition</td><td>Age-of-acquisition norms (2,614 words)</td><td><span class="license-badge license-ccby">CC-BY 4.0</span></td></tr>
             <tr><td>stopwords-iso (English)</td><td>Function words and stopwords</td><td><span class="license-badge license-mit">MIT</span></td></tr>
             <tr><td>TASS Politeness Markers v1</td><td>15 politeness-strategy categories</td><td><span class="license-badge license-tass">CC-BY 4.0</span></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="table-note">Full citations for every dictionary are printed by <code>tass dicts</code>, written into every manifest, and listed in the <a href="https://github.com/SIM-DAD/tass/blob/main/docs/METHODS.md">methods reference</a>. Bring your own too: author a dictionary in any spreadsheet and import it with row-numbered validation, or import a LIWC-format .dic file you have licensed (flagged academic-only in every run's provenance).</p>
+      <p class="table-note">Full citations for every dictionary are printed by <code>tass dicts</code>, written into the manifest of every scoring run that uses it, and listed in the <a href="https://github.com/SIM-DAD/tass/blob/main/docs/METHODS.md">methods reference</a>. Bring your own too: author a dictionary in any spreadsheet and import it with row-numbered validation, or import a LIWC-format .dic file you have licensed (the manifest records its license as unspecified, so check what your license allows).</p>
     </div>
   </section>
 
@@ -234,7 +231,7 @@
         <div class="tlex-item">
           <span class="tlex-name">Affective Norms Extension</span>
           <span class="tlex-status">In development</span>
-          <p class="tlex-desc">A harmonization and coverage-extension layer over the bundled Warriner VAD norms, targeting modern vocabulary gaps. ODC-BY.</p>
+          <p class="tlex-desc">A harmonization and coverage-extension layer over the Warriner VAD norms, targeting modern vocabulary gaps. ODC-BY.</p>
         </div>
       </div>
 
@@ -283,7 +280,6 @@
           <ul>
             <li>Full GUI Edition</li>
             <li>All v1.x updates included</li>
-            <li>Clears a P-card without a signature</li>
           </ul>
           <a href="/buy/" class="btn btn-primary btn-full">Buy</a>
         </div>
