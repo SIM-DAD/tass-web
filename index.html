@@ -63,7 +63,7 @@
     <div class="container">
       <span class="hero-eyebrow parts"><span>Text Analysis for Social Scientists</span><span>A SIM DAD LLC product</span></span>
       <h1>Deterministic, provenance-first text analysis.</h1>
-      <p class="hero-sub">TASS scores text against open, citable dictionaries and shows its work. Same inputs, byte-identical outputs, every time. Every scoring run writes a manifest recording versions, input hashes, licenses, and citations: the record a methods section and a replication both need.</p>
+      <p class="hero-sub">TASS scores text against open, citable dictionaries and shows its work. Same inputs, byte-identical outputs, every time. Every corpus you score gets a manifest recording versions, input hashes, licenses, and citations: the record a methods section and a replication both need.</p>
       <div class="hero-actions">
         <a href="#editions" class="btn btn-primary btn-lg">See the editions</a>
         <a href="https://github.com/SIM-DAD/tass" class="btn btn-ghost btn-lg">Community Edition on GitHub</a>
@@ -132,7 +132,7 @@
         <div class="feature-cell">
           <div class="feature-num parts"><span>02</span><span>Provenance</span></div>
           <h3>Every score traces to open, inspectable dictionaries</h3>
-          <p>Every scoring run writes a manifest: tool and engine versions, SHA-256 of each input, and each lexicon's name, license, license class, and citation. Every bundled dictionary is open and verified for any use. Restricted resources such as LIWC or NRC are never bundled. If you import your own licensed copy, the manifest records it: an NRC EmoLex import is marked academic-only, and a LIWC-format import is marked unspecified, because TASS does not know its license.</p>
+          <p>Every corpus you score gets a manifest: tool and engine versions, SHA-256 of each input, and each lexicon's name, license, license class, and citation. Every bundled dictionary is open and verified for any use. Restricted resources such as LIWC or NRC are never bundled. If you import your own licensed copy, the manifest records it: an NRC EmoLex import is marked academic-only, and a LIWC-format import is marked unspecified, because TASS does not know its license.</p>
         </div>
         <div class="feature-cell">
           <div class="feature-num parts"><span>03</span><span>Statistics</span></div>
@@ -163,7 +163,7 @@
     <div class="container">
       <span class="eyebrow">The bundle</span>
       <h2 id="dict-h">Seven open dictionaries, licenses on the table.</h2>
-      <p class="section-sub">Every bundled dictionary is verified for any use, including commercial. Each scoring run records the name, license, and citation of every dictionary it used in its manifest. Dictionaries published later install free by name from the <a href="https://github.com/SIM-DAD/tass-lexicons">public registry</a>, integrity-checked against a pinned SHA-256.</p>
+      <p class="section-sub">Every bundled dictionary is verified for any use, including commercial. The manifest of each scored corpus records the name, license, and citation of every dictionary used. Dictionaries published later install free by name from the <a href="https://github.com/SIM-DAD/tass-lexicons">public registry</a>, integrity-checked against a pinned SHA-256.</p>
 
       <div class="table-wrap" tabindex="0">
         <table class="data-table">
@@ -186,7 +186,7 @@
           </tbody>
         </table>
       </div>
-      <p class="table-note">Full citations for every dictionary are printed by <code>tass dicts</code>, written into the manifest of every scoring run that uses it, and listed in the <a href="https://github.com/SIM-DAD/tass/blob/main/docs/METHODS.md">methods reference</a>. Bring your own too: author a dictionary in any spreadsheet and import it with row-numbered validation, or import a LIWC-format .dic file you have licensed (the manifest records its license as unspecified, so check what your license allows).</p>
+      <p class="table-note">Full citations for every dictionary are printed by <code>tass dicts</code>, written into the manifest of every corpus scored with it, and listed in the <a href="https://github.com/SIM-DAD/tass/blob/main/docs/METHODS.md">methods reference</a>. Bring your own too: author a dictionary in any spreadsheet and import it with row-numbered validation, or import a LIWC-format .dic file you have licensed (the manifest records its license as unspecified, so check what your license allows).</p>
     </div>
   </section>
 
